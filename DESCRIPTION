@@ -1,8 +1,8 @@
 Package: IFNallometry
 Type: Package
 Title: IFN volume and biomass allometry models
-Version: 0.0.3
-Date: 2025-11-13  
+Version: 0.0.3.0001
+Date: 2026-12-28  
 Authors@R: c(
 	person('Miquel', 'De Caceres', role=c('aut','cre'),
 	email='miquelcaceres@gmail.com'))
@@ -22,5 +22,5 @@ Suggests:
     testthat (>= 3.0.0),
     medfate
 LazyData: true
-RoxygenNote: 7.3.3
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2

@@ -17,7 +17,7 @@
 16;Pyrus spp.
 17;Cedrus atlantica
 18;Chamaecyparis lawsoniana
-19;Otras coníferas
+19;Otras coniferas
 20;Pinos
 21;Pinus sylvestris
 22;Pinus uncinata
@@ -28,7 +28,7 @@
 27;Pinus canariensis
 28;Pinus radiata
 29;Otros pinos
-30;Mezcla de coníferas
+30;Mezcla de coniferas
 31;Abies alba
 32;Abies pinsapo
 33;Picea abies
@@ -48,7 +48,7 @@
 47;Quercus canariensis
 48;Quercus rubra
 49;Otros quercus
-50;Mezcla de árboles de ribera
+50;Mezcla de arboles de ribera
 51;Populus alba
 52;Populus tremula
 53;Tamarix spp.
@@ -57,7 +57,7 @@
 56;Ulmus minor
 57;Salix spp.
 58;Populus nigra
-59;Otros árboles ripícolas
+59;Otros arboles ripicolas
 60;Mezcla de eucaliptos
 61;Eucalyptus globulus
 62;Eucalyptus camaldulensis
@@ -88,7 +88,7 @@
 87;Ocotea phoetens
 88;Apollonias barbujana
 89;Otras laurisilvas
-90;Mezcla de pequeñas frondosas
+90;Mezcla de pequenas frondosas
 91;Buxus sempervirens
 92;Robinia pseudacacia
 93;Pistacia terebinthus

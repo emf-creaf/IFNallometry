@@ -6,16 +6,22 @@ export(IFNbiomass_medfate)
 export(IFNvolume)
 export(IFNvolume_forestindicators)
 export(IFNvolume_medfate)
-importFrom(cli,cli_abort)
-importFrom(cli,cli_alert_warning)
-importFrom(cli,cli_progress_bar)
-importFrom(cli,cli_progress_update)
-importFrom(dplyr,bind_rows)
-importFrom(dplyr,distinct)
-importFrom(dplyr,group_by)
-importFrom(dplyr,summarize)
-importFrom(dplyr,summarize_at)
-importFrom(tibble,add_column)
-importFrom(tibble,as_tibble)
-importFrom(tibble,tibble)
+importFrom(cli,
+  cli_abort,
+  cli_alert_warning,
+  cli_progress_bar,
+  cli_progress_update
+)
+importFrom(dplyr,
+  bind_rows,
+  distinct,
+  group_by,
+  summarize,
+  summarize_at
+)
+importFrom(tibble,
+  add_column,
+  as_tibble,
+  tibble
+)
 importFrom(tidyr,"%>%")
